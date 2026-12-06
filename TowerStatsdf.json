@@ -2356,6 +2356,86 @@
             }
         ]
     },
+        "Scott": {
+        "Type": "Nuke",
+        "Image": "rbxassetid://126811661998047",
+        "Rarity": "Nightmare",
+        "Description": "50% for deal x1.5 damage and another 25% to do an AOE attack with x2 damage",
+        "PlacePrice": 6000,
+        "Max": 1,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Offset": 0,
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 12,
+                "Damage": 1500,
+                "Cooldown": 3,
+            },
+            {
+                "Price": 12000,
+                "Range": 15,
+                "Damage": 2900,
+                "Cooldown": 2.5,
+            },
+            {
+                "Price": 21000,
+                "Range": 19,
+                "Damage": 4200,
+                "Cooldown": 2.15,
+            },
+            {
+                "Price": 40000,
+                "Range": 22,
+                "Damage": 6000,
+                "Cooldown": 1.5,
+            }
+        ]
+    },
+        "Sharpshooter Puppet": {
+        "Type": "Pierce",
+        "Image": "rbxassetid://119682770178531",
+        "Rarity": "Nightmare",
+        "Description": "25% for deal x3 damage",
+        "PlacePrice": 10000,
+        "Max": 1,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Offset": 0,
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 25,
+                "Damage": 6000,
+                "Cooldown": 6,
+            },
+            {
+                "Price": 15000,
+                "Range": 30,
+                "Damage": 2900,
+                "Cooldown": 5,
+            },
+            {
+                "Price": 22500,
+                "Range": 35,
+                "Damage": 4200,
+                "Cooldown": 4,
+            },
+            {
+                "Price": 37000,
+                "Range": 40,
+                "Damage": 6000,
+                "Cooldown": 3,
+            }
+        ]
+    },
         "Blighted Endo Bonnie": {
         "Type": "Splash",
         "Image": "rbxassetid://87258873019107",
