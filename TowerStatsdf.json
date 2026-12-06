@@ -2356,7 +2356,7 @@
             }
         ]
     },
-        "Scott": {
+    "Scott": {
         "Type": "Nuke",
         "Image": "rbxassetid://126811661998047",
         "Rarity": "Nightmare",
@@ -2396,7 +2396,7 @@
             }
         ]
     },
-        "Sharpshooter Puppet": {
+    "Sharpshooter Puppet": {
         "Type": "Pierce",
         "Image": "rbxassetid://119682770178531",
         "Rarity": "Nightmare",
