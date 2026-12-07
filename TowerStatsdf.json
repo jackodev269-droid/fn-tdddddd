@@ -77,7 +77,7 @@
             }
         ]
     },
-        "Party Time Chica": {
+    "Party Time Chica": {
         "Type": "Explosion",
         "Image": "rbxassetid://106318800289412",
         "Rarity": "Epic",
@@ -507,7 +507,7 @@
             }
         ]
     },
-        "Valkyrie Prime": {
+    "Valkyrie Prime": {
         "Type": "Continuous Splash",
         "Image": "rbxassetid://16781017510",
         "Rarity": "Nightmare",
@@ -951,7 +951,7 @@
             }
         ]
     },
-        "Bomber Boy": {
+    "Bomber Boy": {
         "Type": "Nuke",
         "Image": "rbxassetid://85451116880408",
         "Rarity": "Nightmare",
@@ -1576,7 +1576,7 @@
             }
         ]
     },
-        "Tarnished Spring Bonnie": {
+    "Tarnished Spring Bonnie": {
         "Type": "Pierce",
         "Image": "rbxassetid://18777411515",
         "Rarity": "Secret",
@@ -2308,7 +2308,7 @@
             }
         ]
     },
-        "Reactor Freddy": {
+    "Reactor Freddy": {
         "Type": "Poison",
         "Image": "rbxassetid://126942424529910",
         "Rarity": "Nightmare",
@@ -2374,25 +2374,25 @@
                 "Price": 0,
                 "Range": 12,
                 "Damage": 1500,
-                "Cooldown": 3,
+                "Cooldown": 3
             },
             {
                 "Price": 12000,
                 "Range": 15,
                 "Damage": 2900,
-                "Cooldown": 2.5,
+                "Cooldown": 2.5
             },
             {
                 "Price": 21000,
                 "Range": 19,
                 "Damage": 4200,
-                "Cooldown": 2.15,
+                "Cooldown": 2.15
             },
             {
                 "Price": 40000,
                 "Range": 22,
                 "Damage": 6000,
-                "Cooldown": 1.5,
+                "Cooldown": 1.5
             }
         ]
     },
@@ -2414,29 +2414,29 @@
                 "Price": 0,
                 "Range": 25,
                 "Damage": 6000,
-                "Cooldown": 6,
+                "Cooldown": 6
             },
             {
                 "Price": 15000,
                 "Range": 30,
                 "Damage": 2900,
-                "Cooldown": 5,
+                "Cooldown": 5
             },
             {
                 "Price": 22500,
                 "Range": 35,
                 "Damage": 4200,
-                "Cooldown": 4,
+                "Cooldown": 4
             },
             {
                 "Price": 37000,
                 "Range": 40,
                 "Damage": 6000,
-                "Cooldown": 3,
+                "Cooldown": 3
             }
         ]
     },
-        "Blighted Endo Bonnie": {
+    "Blighted Endo Bonnie": {
         "Type": "Splash",
         "Image": "rbxassetid://87258873019107",
         "Rarity": "Nightmare",
