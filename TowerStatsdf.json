@@ -2509,24 +2509,24 @@
                 "Range": 16,
                 "Damage": 2500,
                 "Cooldown": 1.75,
-                "Poison": 250,
-                "PoisonLength": 1
+                "Bleed": 250,
+                "BleedLength": 1
             },
             {
                 "Price": 9000,
                 "Range": 18,
                 "Damage": 3200,
                 "Cooldown": 1.5,
-                "Poison": 320,
-                "PoisonLength": 1
+                "Bleed": 320,
+                "BleedLength": 1
             },
             {
                 "Price": 15000,
                 "Range": 22,
                 "Damage": 5000,
                 "Cooldown": 1.5,
-                "Poison": 500,
-                "PoisonLength": 1
+                "Bleed": 500,
+                "BleedLength": 1
             }
         ]
     },
