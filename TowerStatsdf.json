@@ -741,6 +741,52 @@
             }
         ]
     },
+    "Blighted Foxy": {
+        "Type": "Pierce",
+        "Image": "rbxassetid://120390810414380",
+        "Rarity": "Nightmare",
+        "Description": "Attack Applies 1% of bleed every second for 3 seconds",
+        "PlacePrice": 5000,
+        "Max": 3,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Offset": 0,
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 12,
+                "Damage": 100,
+                "Cooldown": 1
+            },
+            {
+                "Price": 5000,
+                "Range": 14,
+                "Damage": 250,
+                "Cooldown": 0.9
+            },
+            {
+                "Price": 7400,
+                "Range": 16,
+                "Damage": 750,
+                "Cooldown": 0.82
+            },
+            {
+                "Price": 11000,
+                "Range": 18,
+                "Damage": 1200,
+                "Cooldown": 0.8
+            },
+            {
+                "Price": 24000,
+                "Range": 20,
+                "Damage": 2000,
+                "Cooldown": 0.75
+            }
+        ]
+    },
     "Withered Golden Freddy": {
         "Type": "Single Wither",
         "Image": "rbxassetid://16781122207",
