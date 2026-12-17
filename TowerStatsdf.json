@@ -2501,8 +2501,8 @@
                 "Range": 14,
                 "Damage": 2000,
                 "Cooldown": 2,
-                "Bleed": 200,
-                "BleedLength": 1
+                "Poison": 200,
+                "PoisonLength": 1
             },
             {
                 "Price": 5000,
